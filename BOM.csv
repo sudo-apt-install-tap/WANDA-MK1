@@ -1,7 +1,7 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 PCB,1,JLCPCB,$1.50,$1.50,https://jlcpcb.com/
 ESP32 c3 super mini,1,Self Sourced,$0.00,$0.00,https://quartzcomponents.com/products/esp32-c3-super-mini-development-board-with-soldered-headers-hw-466ab
-NRF24,2,Self Sourced,$0.00,$0.00,https://me.co
+NRF24,2,Self Sourced,$0.00,$0.00,https://robu.in/product/2-4ghz-nrf24l01palna-sma-antenna-wireless-transceiver-communication-module-1km/
 Buttons,3,Self Sourced,$0.00,$0.00,https://me.com
 "0.96"" OLED",1,Self Sourced,$0.00,$0.00,https://me.com
 3D Printing,1,Print-Legion,$3.70,$3.70,https://hackclub.slack.com/archives/C083P4FJM46/p1793903430177099
