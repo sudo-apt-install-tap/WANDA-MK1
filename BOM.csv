@@ -1,6 +1,6 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 PCB,1,JLCPCB,$1.50,$1.50,https://jlcpcb.com/
-ESP32 c3 super mini,1,Self Sourced,$0.00,$0.00,https://NoSource.com
+ESP32 c3 super mini,1,Self Sourced,$0.00,$0.00,https://quartzcomponents.com/products/esp32-c3-super-mini-development-board-with-soldered-headers-hw-466ab
 NRF24,2,Self Sourced,$0.00,$0.00,https://me.co
 Buttons,3,Self Sourced,$0.00,$0.00,https://me.com
 "0.96"" OLED",1,Self Sourced,$0.00,$0.00,https://me.com
